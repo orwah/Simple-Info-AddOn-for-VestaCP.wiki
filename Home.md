@@ -5,7 +5,7 @@ this is a simple try to make a customizable welcome page , so beginner clients c
 
 Generally Users will see this "info" welcome page like this :
 
-![](https://raw.githubusercontent.com/orwah/Simple-Info-AddOn-for-VestaCP/master/info1.jpg)
+![](https://raw.githubusercontent.com/orwah/Simple-Info-AddOn-for-VestaCP/master/main.png)
 
 
 
